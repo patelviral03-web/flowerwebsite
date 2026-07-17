@@ -1,0 +1,8 @@
+{
+  "name": "Aura Floral Blog",
+  "description": "A cinematic, minimalist floral photography blog with glassmorphism and premium aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
